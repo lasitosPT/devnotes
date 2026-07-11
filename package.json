@@ -1,0 +1,15 @@
+{
+  "name": "devnotes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practical how-to guides and notes for developers, distilled from real projects.",
+  "license": "MIT",
+  "author": "Pedro Lascasas Pinto",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.9.5"
+  }
+}
